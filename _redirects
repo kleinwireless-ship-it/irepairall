@@ -9,3 +9,6 @@ https://www.irepairall.co/* https://houstonphonerepair.com/:splat  301!
 # Redirect any subpages that might not have a direct match 
 # to the new homepage as a fallback (Optional but recommended)
 /old-page-name  /new-page-name  301
+
+# $20-off offer page (email campaign, Dec 2026) — clean URL serves the offer page
+/20-off  /20-off-repair.html  200
