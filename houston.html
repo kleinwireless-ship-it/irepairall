@@ -1,27 +1,21 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Visit Our Local Houston Store | Klein Wireless Phone Repair</title>
     
     <meta name="description" content="Visit Klein Wireless Phone Repair at our physical Houston storefront inside FoodTown. Local expert repair for the community since 2008.">
-    <link rel="canonical" href="https://houstonphonerepair.com/local-store.html">
+    <link rel="canonical" href="https://houstonphonerepair.com/houston">
 
-    <!-- Preconnect to external domains -->
-    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    
+    
     <link rel="preconnect" href="https://www.googletagmanager.com">
 
-    <!-- CRITICAL CSS: Fixes LCP and prevents Layout Shifts -->
-    <style>
-        body { visibility: hidden; opacity: 0; }
-        body.loaded { visibility: visible; opacity: 1; transition: opacity 0.2s ease-in; }
-        .hero-min-height { min-height: 400px; }
-        .store-gradient { background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); }
-        .map-container { aspect-ratio: 16/9; width: 100%; border-radius: 2rem; overflow: hidden; background: #f1f5f9; }
-    </style>
+    
+    
 
-    <!-- Local Business Schema (CRITICAL for Google Verification) -->
+    
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -56,107 +50,78 @@
       ]
     }
     </script>
+<link rel="stylesheet" href="/style.css">
 </head>
-<body class="bg-white text-slate-900 overflow-x-hidden">
-
-    <!-- Simple Navigation -->
-    <nav class="h-20 flex items-center bg-white border-b border-slate-100">
-        <div class="max-w-7xl mx-auto px-4 w-full flex justify-between items-center">
-            <a href="/" class="flex flex-col">
-                <span class="text-xl font-black text-blue-600 uppercase">KLEIN WIRELESS</span>
-                <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">LOCAL STOREFRONT</span>
-            </a>
-            <a href="tel:8322491111" class="px-5 py-2.5 bg-blue-600 text-white font-bold rounded-xl text-sm">Call 832-249-1111</a>
-        </div>
-    </nav>
-
-    <main>
-        <!-- Physical Location Hero -->
-        <section class="py-16 lg:py-24 bg-slate-50">
-            <div class="max-w-7xl mx-auto px-4 lg:grid lg:grid-cols-2 gap-12 items-center hero-min-height">
-                <div>
-                    <span class="inline-block px-4 py-1.5 mb-6 text-xs font-black tracking-widest text-blue-700 uppercase bg-blue-100 rounded-full">Your Local Neighborhood Shop</span>
-                    <h1 class="text-4xl md:text-6xl font-black text-slate-900 leading-tight mb-6">
-                        Visit Our Physical <span class="text-blue-600">Houston Store</span>
-                    </h1>
-                    <p class="text-xl text-slate-600 mb-8 leading-relaxed">
-                        We are a <strong>local, brick-and-mortar business</strong> located inside <strong>FoodTown</strong>. Come see us in person for face-to-face assistance with your devices.
-                    </p>
-                    
-                    <!-- Core Info Block -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
-                        <div class="p-6 bg-white rounded-2xl shadow-sm border border-slate-200">
-                            <p class="text-[10px] font-black text-blue-600 uppercase tracking-widest mb-2">Store Address</p>
-                            <p class="font-bold text-slate-900">2770 N Sam Houston Pkwy W<br>Suite 1504, Houston, TX 77038</p>
-                        </div>
-                        <div class="p-6 bg-white rounded-2xl shadow-sm border border-slate-200">
-                            <p class="text-[10px] font-black text-blue-600 uppercase tracking-widest mb-2">Current Status</p>
-                            <p id="store-status" class="font-bold text-slate-900">Loading hours...</p>
-                        </div>
-                    </div>
-
-                    <a href="https://maps.app.goo.gl/jfm1cNtZSyXXtoDT8" target="_blank" class="inline-block px-10 py-5 store-gradient text-white font-black rounded-2xl shadow-xl hover:scale-[1.02] transition-transform uppercase tracking-widest text-sm">
-                        Get Instant Directions
-                    </a>
-                </div>
-
-                <!-- Visual Store Proof -->
-                <div class="mt-12 lg:mt-0 relative">
-                    <div class="map-container shadow-2xl border-4 border-white">
-                        <iframe id="hero-map" src="about:blank" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3457.357264698599!2d-95.46092379999999!3d29.94040069999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640c93b8b08bd61%3A0x8a3b11cf70ca4aeb!2sKlein%20Wireless%20Phone%20Repair!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Operating Hours Table (Clear Visibility) -->
-        <section class="py-20 bg-white">
-            <div class="max-w-3xl mx-auto px-4 text-center">
-                <h2 class="text-3xl font-black mb-10 uppercase tracking-tight">Store Hours of Operation</h2>
-                <div class="bg-slate-50 rounded-[2.5rem] p-8 md:p-12 overflow-hidden border border-slate-100">
-                    <ul class="space-y-4 text-lg font-medium">
-                        <li class="flex justify-between pb-4 border-b border-slate-200"><span>Monday</span> <span class="font-black">10:00 AM – 8:00 PM</span></li>
-                        <li class="flex justify-between pb-4 border-b border-slate-200"><span>Tuesday</span> <span class="font-black">10:00 AM – 8:00 PM</span></li>
-                        <li class="flex justify-between pb-4 border-b border-slate-200"><span>Wednesday</span> <span class="font-black">10:00 AM – 8:00 PM</span></li>
-                        <li class="flex justify-between pb-4 border-b border-slate-200"><span>Thursday</span> <span class="font-black">10:00 AM – 8:00 PM</span></li>
-                        <li class="flex justify-between pb-4 border-b border-slate-200"><span>Friday</span> <span class="font-black">10:00 AM – 8:00 PM</span></li>
-                        <li class="flex justify-between pb-4 border-b border-slate-200"><span>Saturday</span> <span class="font-black">10:00 AM – 8:00 PM</span></li>
-                        <li class="flex justify-between text-blue-600 font-black"><span>Sunday</span> <span>12:00 PM – 7:00 PM</span></li>
-                    </ul>
-                </div>
-                <p class="mt-8 text-slate-500 font-medium italic text-sm">Walk-ins are always welcome. No appointment necessary.</p>
-            </div>
-        </section>
-
-        <!-- Local Presence Section -->
-        <section class="py-20 bg-slate-900 text-white">
-            <div class="max-w-7xl mx-auto px-4 text-center">
-                <h2 class="text-3xl font-black mb-12 uppercase">Community Storefront Since 2008</h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="p-8 bg-slate-800 rounded-3xl">
-                        <h3 class="text-blue-400 font-black text-xl mb-4">Inside FoodTown</h3>
-                        <p class="text-slate-400">Conveniently located within the FoodTown shopping center on North Sam Houston Pkwy W.</p>
-                    </div>
-                    <div class="p-8 bg-slate-800 rounded-3xl">
-                        <h3 class="text-blue-400 font-black text-xl mb-4">Houston Owned</h3>
-                        <p class="text-slate-400">Locally owned and operated business serving the Klein and Spring communities for over 18 years.</p>
-                    </div>
-                    <div class="p-8 bg-slate-800 rounded-3xl">
-                        <h3 class="text-blue-400 font-black text-xl mb-4">Physical Inventory</h3>
-                        <p class="text-slate-400">We stock hundreds of physical replacement parts in-store to provide immediate local assistance.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="py-12 bg-white border-t border-slate-100 text-center">
-        <p class="text-[10px] font-black text-slate-300 uppercase tracking-[0.5em]">© 2026 Klein Wireless Phone Repair - Physical Storefront</p>
-    <p class="text-center text-sm pb-8"><a href="/terms" class="text-blue-600 font-bold hover:underline">Terms &amp; Conditions</a></p></footer>
-
-    <!-- DELAYED SCRIPTS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
+<body>
+<header><div class="wrap hbar">
+<a class="brand" href="/"><img src="/data:image/webp;base64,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" alt="Klein Wireless — Houston Phone Repair logo" width="44" height="44"><span class="lockup"><span class="l1">KLEIN WIRELESS</span><span class="l2">HOUSTON PHONE REPAIR</span></span></a>
+<nav aria-label="Main">
+<a class="nl" href="/#services">Services</a><a class="nl" href="/#prices">Prices</a><a class="nl" href="/techs.html">Technicians</a><a class="nl" href="/#visit">Visit</a>
+<a class="btn btn-navy btn-call" href="tel:8322491111">Call 832-249-1111</a>
+</nav>
+</div></header>
+<main>
+<div class="page-hero"><div class="wrap page-hero-in"><div><p class="crumb"><a href="/">Home</a> / Visit Our Houston Store</p><p class="eyebrow">Your Local Neighborhood Shop</p><h1>Visit Our Physical Houston Store</h1><p class="lead">We are a local, brick-and-mortar business located inside FoodTown. Come see us in person for face-to-face assistance with your devices.</p>
+<div class="cta-row"><a class="btn btn-amber" href="tel:8322491111">Call 832-249-1111</a><a class="btn btn-outline" href="https://maps.app.goo.gl/jfm1cNtZSyXXtoDT8" target="_blank" rel="noopener">Get directions</a></div>
+<div class="trust"><span><span class="stars">★★★★★</span> <b>5.0</b> · 370+ Google reviews</span><span>Since <b>2008</b></span><span>Inside FoodTown · <b>77038</b></span><span><b>30-day</b> warranty</span></div>
+</div><figure class="hero-img"><img src="/images/technician-fixing-iphone-houston.webp" alt="Technician repairing a phone at Klein Wireless Houston Phone Repair store in 77038" width="720" height="450" fetchpriority="high"><figcaption><b>Klein Wireless · Houston Phone Repair</b> · inside FoodTown, 77038</figcaption></figure></div></div>
+<section><div class="wrap"><div class="visit">
+<div><div class="sec-head" style="margin-bottom:24px"><p class="eyebrow">Store Address</p><h2>Inside FoodTown, Beltway 8 &amp; Veterans Memorial</h2><p>2770 N Sam Houston Pkwy W, Suite 1504, Houston, TX 77038.</p></div>
+<p style="margin-bottom:18px"><span class="status-pill">Current Status: <span id="store-status">Loading hours...</span></span></p>
+<dl><dt>Address</dt><dd>2770 N Sam Houston Pkwy W<br>Suite 1504, Houston, TX 77038</dd>
+<dt>Phone</dt><dd><a href="tel:8322491111" style="color:var(--amber-d);font-weight:700">832-249-1111</a></dd>
+<dt>Hours</dt><dd>Mon–Sat 10AM–8PM<br>Sun 12PM–7PM</dd></dl>
+<div class="cta-row" style="margin-top:28px"><a class="btn btn-amber" href="tel:8322491111">Call 832-249-1111</a><a class="btn btn-navy" href="https://maps.app.goo.gl/jfm1cNtZSyXXtoDT8" target="_blank" rel="noopener">Get Instant Directions</a></div></div>
+<div class="map"><iframe id="hero-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3457.357264698599!2d-95.46092379999999!3d29.94040069999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640c93b8b08bd61%3A0x8a3b11cf70ca4aeb!2sKlein%20Wireless%20Phone%20Repair!5e0!3m2!1sen!2sca!4v1774277678765!5m2!1sen!2sca" title="Map to Klein Wireless — Houston Phone Repair, 77038" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</div></div></section>
+<section class="grey"><div class="wrap"><div class="sec-head"><p class="eyebrow">Hours</p><h2>Store Hours of Operation</h2><p>Walk-ins are always welcome. No appointment necessary.</p></div>
+<table class="hours-table"><thead><tr><th>Day</th><th style="text-align:right">Hours</th></tr></thead><tbody><tr><td>Monday</td><td class="amt">10:00 AM – 8:00 PM</td></tr><tr><td>Tuesday</td><td class="amt">10:00 AM – 8:00 PM</td></tr><tr><td>Wednesday</td><td class="amt">10:00 AM – 8:00 PM</td></tr><tr><td>Thursday</td><td class="amt">10:00 AM – 8:00 PM</td></tr><tr><td>Friday</td><td class="amt">10:00 AM – 8:00 PM</td></tr><tr><td>Saturday</td><td class="amt">10:00 AM – 8:00 PM</td></tr><tr><td>Sunday</td><td class="amt">12:00 PM – 7:00 PM</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap"><div class="sec-head"><p class="eyebrow">Since 2008</p><h2>Community Storefront Since 2008</h2></div>
+<div class="feat-grid">
+<article class="feat"><h3>Inside FoodTown</h3><p>Conveniently located within the FoodTown shopping center on North Sam Houston Pkwy W.</p></article>
+<article class="feat"><h3>Houston Owned</h3><p>Locally owned and operated business serving the Klein and Spring communities for over 18 years.</p></article>
+<article class="feat"><h3>Physical Inventory</h3><p>We stock hundreds of physical replacement parts in-store to provide immediate local assistance.</p></article>
+</div></div></section>
+<section class="grey related"><div class="wrap"><div class="sec-head"><p class="eyebrow">Keep Exploring</p><h2>More repair services in Houston 77038</h2><p>One shop inside FoodTown at Beltway 8 &amp; Veterans Memorial — honest quotes confirmed before work begins.</p></div>
+<div class="pills"><a href="/iphone-repair-houston">iPhone Repair Houston</a><a href="/samsung-repair-houston">Samsung Repair Houston</a><a href="/ipad-repair-houston">iPad Repair Houston</a><a href="/battery-replacement-houston">Battery Replacement Houston</a><a href="/charging-port-repair-houston">Charging Port Repair Houston</a><a href="/computer-repair-houston">Computer &amp; MacBook Repair</a><a href="/ps5-repair-houston">PS5 &amp; Console Repair</a></div><div class="pills" style="margin-top:12px"><a href="/phone-repair-klein-tx">Phone Repair Klein TX</a><a href="/phone-repair-spring-tx">Phone Repair Spring TX</a><a href="/phone-repair-aldine-tx">Phone Repair Aldine TX</a><a href="/phone-repair-greenspoint-houston">Phone Repair Greenspoint</a><a href="/phone-repair-willowbrook-houston">Phone Repair Willowbrook</a><a href="/phone-repair-jersey-village-tx">Phone Repair Jersey Village</a><a href="/phone-repair-champions-houston">Phone Repair Champions Houston</a></div></div></section>
+<section class="visit-band"><div class="wrap"><h2>Inside FoodTown, Beltway 8 &amp; Veterans Memorial</h2>
+<p>2770 North Sam Houston Pkwy W Suite 1504, Houston, TX 77038 · Mon–Sat 10AM–8PM · Sun 12PM–7PM</p>
+<div class="cta-row" style="justify-content:center;margin:0"><a class="btn btn-amber" href="tel:8322491111">Call 832-249-1111</a><a class="btn btn-outline" href="https://maps.app.goo.gl/jfm1cNtZSyXXtoDT8" target="_blank" rel="noopener">Get directions</a></div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="fgrid">
+<div>
+<a class="brand" href="/"><img src="/data:image/webp;base64,UklGRhoRAABXRUJQVlA4IA4RAABQSQCdASqgAKAAPlEijUUjoiEUrCZoOAUEoGep1EESdnR835uVXfu/4k6IorPrR8vfqv7H+Tvvh/3PsX/N//c9wD9L+kl+1vqA/cD1X/8B+pfuV/tX43f4D5BP5v/hf//7Of+09g79kvYA/cD0y/3J+ED+0f8H9zfat//97R/reka9X+0u8H6k3yX7o/mf7z+5f9b96vDfgHfkn84/0nAr2h9Bf3L+pf8Pwdv6j0R+vPsBfqf/tuP79H9gX+U/2b/v+or/zf538qvcZ9R/97/P/AZ/Of7d/0exZ+56FWJTZ1smYvUo88Osfi+4GSxu3Y5xwdCyAVOoAqdr7bMPCL98d9p4CiIgl6VnxgX2ivOPXYNaeI0OhzJCmEnZ4Grpf65E42gB24YUeYVOKUmVNqtK3ZZkpz3zGP9i/A8yYdF298ZemA5asu/272LTz5fBe1/Twf45Gs5l64oeGHTffTA0uXTOV57WXN3pnvQICpdZ9w40aln/SWy/a8dNigqCytVpbTGEbNbRwp0VFYFG3dcsUGSxbyEusDxpPITB5ojzro4kv8dtH3KArKFmMtovcV0202UOksZOc4WKpIhhGNbr/7+asCfoyOEaQiySg3TmmuE2I2+wp/gWVJ8EtlfOb+AqSNZRhM4CVHhwKptia8UJCexvp+PLO9XGd8H2o+tjXwbUv2/U7ZvyEiVksByW6O64PJmmtoyepRa0Yu1yMLosbHBLLUoymJfTVBB/0Sck61EeSIG9bIMiuxJwfbjoCxYfvBnYAg62WAIAK5ZFq5JiV3RgAP78Tadz4kL82Cq/SLHBrYHpAbYTcDFR4LSmHNTfmJOudAgfYiCVJzEv4Dy2n0ip9L2eKqxtuPt6jY/4fuBeY/qCl9B8RTjoE4ZmoQ1IxY89Kvroxgs6+hXRUic22DVfIGnOgalfXeODHu75YcOGwPknODMmvOM6uaQjg3CepZNVoqSvTYYQUO8VUYmABv/5IqAvVO4A4wMjFEbiOzq8mn7UnqR+vSlR2bWXJZ770PfUd7iVTjIRQPboBPXlH3OaLpXutSvAx4oIPTO3LLTDW9h5c28BSAjUxyFVRJQmvnCpv3D6TJD80j7g/rFqqP+Gga8F7tkfLIh4cMVdrVKdaizzosAEUVp8HwdOSjYvjCp+zsDcTztLivNZY3UXpyKFSeThNdsvceT9DRURtofR24HUevYeXCgqT9X42qlQsyxrAnAnITjn8v9U/VEJRQm2HuwiMSmpH4lvs+ES//NYu0lR3GnrAdidiywrQt6OGwxNUMUYAKj+fHZN/0/HIYvg4RxF2E8tjnQy3gaP/fiolmrb5I9h6Naq7HlLrHyGXfVylG8edNf31z0uqxHLUTxP69BPBuW2UXI+mMXdpfrXbhmR/r8LuQP7TmIVJCQZTBGgBqmuhXOc2Ph7Yvk8AT7AENcIWE5t3Mavac74PtOFjDoaCcQpiB7EKTHbzPAEApGG1XqrUDT833r2UJiyT3SY9ivDdgwL+wkrCdgHwzX2M0oWi/sk9Zaynzva7vibI+zO3/fSS5H9YxchN02RLRFhzTQbr0G4rmrrSK73Ucb/d2qMmF2Dk62zpaaJ+cpn9+4GGrHncza4ZedEow8oKHM0abnaRtI+dqnjKP88w12JHjjFXKgNCwZMi8wj3GBWVfmrSDq1w4bmTi6BTTkaEz4QYDrT9D9L/7T6jzfniy4B0OCMvx/vIPLYDwDw7b3dCDAVK8SoCgDciBtzo5v/2F6yDkWu2xhjSjxGQ5hn/5RCtA8t77AkGTbtCz/mcH7EPU6/HRVL++cozX6K+sR3SMDM2ttGtE2ukSe/Tb86/3AC/nU/WpzkoGzbiGTozXQEhnayanUPclA1koz6fskDopZRQOXEkfVz8V8oaHMNedi+WzA73xUPeQ9H5LQ2ty/Dm7TXFs16Ta3qQrEFzbAQHlQPXfnUOeeZwb9uTmBp//Q6+Vn3KhK57M9byI4b/AnzGGg5/4S6wJvJmYbQMl7kX6LxlYpkJLKbaoiEP3xAajHKjWwciRkf2vejCvrrfEDf7xhq772ggbDkOMeErsFH5pVaeAzDvxI5zCRz98i+KJBS6AUadqwIvw9BgXap5qfcP2iatAoVD1ka+vgGwTXfCEHHv2gbWELziAx/cMkqmdeNimaGp/HLhwecfakSof4630n8bcTpvrSs2pbWyC3ObuzK4KeuV0JcxSeKzh35K6FSLbXNl9+oNJgIkgrouARaQGwYWfFvnkzjXZIHEx2eaUYfxf+qlPbquAOmVqT0VBMuZUxe1YfVP08z7aq9e7yPkr0jngfPg4cqJoFaAcWjD9gopxYfS++6wHDPtLY4BPiBxfW1+zS2y+oRYBFe74oVRFEl4zJh06DeS/k979KFXPsPOSsz5JTSuaTVvI8hRKBIZBJXNLS0YuOZ7wxaOX0kXklmShy07S0bD7y/zC9+jc1PPGFpQn6VoR/gGf1hc2/dUeVSnHqmQQHEb//q1Jqo2X5da+LMygMc/Zlav5P3Nc//++DYWGO4qBIyixqH/26TSsJ3BleL8kmie9Q8uZSvMl6tUto91owFvhKMfC8QBXbuKT/im8QnRJJGS0yCMq4U9lJTSZaVxdpuwj27uAlD914Lx1HYkPO9e2nXpGypAYrbde28dm7/Iqvx1Y8xlXO9zXypALGuASjzLGVPKFDr0/KJAzJEfwMtgSxQqyEVf9NOPYkJPswlhfY3gv2CJzNSDE2ykbo0GV8lkrQhHNoAcUJF17fRm5pGUtYzZMJo/I4g1JQ+e61MgcrQ2dbN2diAYGYx6ayr+U1Wf++/sXD5r8rhpA6CctP7bMnqU1iVRHFeVWDPeIE6NMWxw7YOmJN4q5bwN6+veGBnaM7ZWO1JzZn24SVzRSrGr3qf/b7pk3vBUf6BzarXZSiZU6TwIDZ4e0g1yEXzajoHPUy9NLeMQdf4K1eafrv1IneqvyHzB+uOtNVv8c3PIdjEIWpqLRQyET9myVj6+NAGt6M7I6RQ2Aed/Yjb6azVXxE8TCTQf87MbWSG+KLIikMVvmQVMisOveDox3LerV6y+PEHNH3NVe73gLmpECEDDsh7QdGAvmUkP+8dMEgB8UlkvR4yMuuzaKQqSAlw69XtcNn+Su9WO7Z2spKTAhMF8U5fM9vNz2tT2YSpwFHsvnE4V023ixOdhGX1H86o3jmNEVbr3/gt5JrYaCispIyMx8HuBfx7jRzFTMGB3hWImisYjsS0UOpsLZ8Y1oR9OBmJEM/fH1fnHK2BRiQvUxkcHHtn1pVl+at2PRWF9uNrHVWMIq9Jv1VbwVvIfHttGmFg4Eb1KnfrF/xDi6xpPz3+1d9zO7RrLIedRob1ZF9ytt7wQrhtUfF9Z4H32sBpeu8pgEkArix6IHBb+2CexF1rz0GlipyDTw6JuoYp+a21946GIN+SWCoXbakiozdTA18OrIpZFVIpsW0RUt2zeyu4BoCoAQEFVsYN6lC/1wmXc0BqnmHw5L+MJ/c5hz8aVjvzFG3kDzcO/EF++jDRl7SfustS2FWM9QE7s8gUPgYs7zHJhLfKfJbURRboIJjezDxRjGkHaOtZnVZ0uXD67nOCO2mCwM8DtGxRVvbwZHijY0k8sZFssRxf1L/K9SZuXXybNApJ0HlEdIoSzVN6BC9qFeRA3v67xEvf4EgDiqz4gkNPLziHSr9OUh0SiA/P+nHF4NFOc0uRprzCAcAHcfNNGjULhEr/6Xa/rRxZBs3fVAH4ieidCPjKOp6VDcCYt7isiFBdfX3aa/S4/pfGgWx/tJBy2XazAvvGV9FCPyPZcyY+LhrmAfdl+HJaxSmEs19xip4K1iUcMMGMGEQKFom/Y4CuUe1mHrg04z8iOGdYqwyvgHBNy9a58JhUuHYDqUmOZMAx9JUhTrKzCkK6vo3fIoDBGEshDfLmfvX2wwJcLS6TowqMHG5knWx4aWyEE8/R8qXQsLvqXy6ld5pEF2zSdkdhemPZ78WaJujL2+qycrf/k85RWiYKlg2TfVom6itWCJEzvQvVqpGH29okXfYrX22qlvnBQLYduzPGvlMhzPFvkIPm2RNTnXSSWo4YWa10ZaoLPAoZOGLQQ0FbebG7cd5f5Er6cgu/1XQp6lQO5HjomKXrKT4l14G8PXSdab2tOPiLB5/C7yaym5RHrgIXi+3vCByp6kIAiv0YOX3bXuuXXVlwPC+bKsWAPnBL+rAxcFykB5KAH/FpBqQO6he/cC5ai/iwp2jn6TB+8l2Qa4KLLtjS7BcS9+ytIwqsL2pPzdD/8u5B6D/5Ma1d4qKu/dXCnFRzq9UcdChUp1cezsaFMZelOZRMbNAbuvfNEVC+Kua/BZgWeeaJnvyXsFEwNV5M5GOTTyPtgbYxLkIf0sgkmuw7ZWWYobVD9eDD4+3hxCkIKnf+14pbg9A5i/dRQElp1T12+5SLvYm8+8Ru61reMInDTdfFeTp5/4utQ2XdXLV+UuF+fx8pbyujlN1tc1sYXhS9hrxfa5FDST3wCws6qTH2k+t45cC9EBYCKc0F3PYYRiAElO/+/KtgKwBDL61NcrIMEUiMsliLWPl93s+HZQPwq9wYQu05WiJ637QRjxFqf+cHBeatpjPd8n/NtudWp0IvBXWhILuAoA9r/dsaHVcAfyF/IT6FB00wAmqUwBC07tM9ryZVN6Ra2Txxqd4vxdAie/7Cntj5n4SwkmVphyr1NTLeSGVzKawkqW0UQKjRKBM1piCh90bSWKHkrCIy2feaPXvT9X8CdS/51827lSMhcDEUzEp08ckjhfOTuHAhK+2VdzIz8dDaKWlMCjSvkMU5PTiK+8UltsQVdZwwQtrgkaQQ4Cp1Ln8EY+tGERviZSY3XkK3SAdvvsVgozhuIe4i4PN6JNQ/JVX7c63rQZ0zv+PQFkPnt9El59gS3U61ngH0kfaQamk9qJHgdUgbqmNyDi//kEjqmKioTWF42O8/3nq2IW5UZCTNmjwFjehyU6llMD6BTGetkoWvk4Gqv2ovdMB3HyHMSBT3kMTTjcVtcWmAiAGrhkvKvxv3VT/iTZLzla/O3YWKc8SVND53V+nZzzaN0k0OQSyFVJK01n8nJIhJ+r5ap4zqs+bjue5fvBAmP+FqsRKqhp8J+ophW2vCuly0TBVEMDGfk0CNWO+Y8R2YvlJt5qN+qClNE2XnpjSJt+BE1JAmflX+dDgCjbNG0KCb0MsLjpY0LJ7RmV6qaZuM2agQ7FqDP/uy4kMYw3mZAn6D4+R/DxK5kqsrxWUo1D1Tces3sHvJDB/wf6tghDuUFGGBRxvPXIgIE0cJ/8B1xo8EmURk2vY0YNWHg9sonLt+j3waHhl+tDmCPd9RwCZ1NooNgFA0s2a4g2B32cDcXayWi4rkM4WqTn1LZlx7oacANYwbpY9eUQ1tNciKJziylHLkMdlwjcDk6OOk8k6oKWXDxG4cPz3b6d62gyupjGxqRtXbm4FI2nm33s4v9AGzMjSlsDrSID75cROs4Z+fZx6ttkZL/vCt97SEuBWa230zNmUQrSkWhsQx2qIs40rGXhy4mYnH1JzLTHSD4ws/bLwhWsJHWpO84rggat9Wffim6ajQb3V7QidE5jR6VYArBQr5hJnlXyo94QKkzrxTpm+vX6T3vsdaaeqHyNojdk7lXKFqWEdzNvWrZrTRkCLh2hGZHxeRDH3+cfr0LUhHJQu2XtNjNCFrCQNvgPR+OGCXPHe4hGu4LndedJMe4zc6A7holzC8Y0qbbCPE+4FkayUYYz895uWfvOiwG/MSUVbrYHdxfU0yobD9UWLsjE6bnXI5MHti3NALIAAA" alt="Klein Wireless — Houston Phone Repair logo" width="44" height="44"><span class="lockup"><span class="l1">KLEIN WIRELESS</span><span class="l2">HOUSTON PHONE REPAIR</span></span></a>
+<p>Houston's trusted repair center for smartphones and computers since 2008. Inside FoodTown, Beltway 8 &amp; Veterans Memorial.</p>
+</div>
+<div><h4>Services</h4><ul>
+<li><a href="/iphone-repair-houston">iPhone Repair Houston</a></li>
+<li><a href="/samsung-repair-houston">Samsung Repair Houston</a></li>
+<li><a href="/ipad-repair-houston">iPad Repair Houston</a></li>
+<li><a href="/battery-replacement-houston">Battery Replacement Houston</a></li>
+<li><a href="/charging-port-repair-houston">Charging Port Repair Houston</a></li>
+<li><a href="/computer-repair-houston">Computer &amp; MacBook Repair</a></li>
+<li><a href="/ps5-repair-houston">PS5 &amp; Console Repair</a></li>
+</ul></div>
+<div><h4>Shop</h4><ul>
+<li><a href="/#prices">Repair Prices</a></li>
+<li><a href="/20-off">$20 Off Offer</a></li>
+<li><a href="/techs.html">Our Technicians</a></li>
+<li><a href="/#visit">Location &amp; Hours</a></li>
+<li><a href="/terms">Terms &amp; Conditions</a></li>
+</ul></div>
+<div><h4>Contact</h4><ul>
+<li>2770 North Sam Houston Pkwy W<br>Suite 1504, Houston, TX 77038</li>
+<li><a href="tel:8322491111">832-249-1111</a></li>
+<li>Mon–Sat 10AM–8PM<br>Sun 12PM–7PM</li>
+<li><a href="https://www.instagram.com/kleinwireless.phonerepair" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@kleinwireless.phonerepair" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.linkedin.com/company/klein-wireless-phone-repair/" target="_blank" rel="noopener">LinkedIn</a></li>
+</ul></div>
+</div>
+<div class="fbot"><span>© 2026 Klein Wireless · Houston Phone Repair</span><span>5.0 ★ from 370+ Google reviews · Since 2008</span></div>
+</div></footer>
+<div class="stickybar"><a class="btn btn-amber" href="tel:8322491111">Call now</a><a class="btn btn-navy" href="https://maps.app.goo.gl/jfm1cNtZSyXXtoDT8" target="_blank" rel="noopener">Directions</a></div>
+<script>
         function updateStoreStatus() {
             const now = new Date();
             const day = now.getDay(); // 0 = Sun, 1 = Mon...
