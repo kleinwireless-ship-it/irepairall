@@ -128,10 +128,10 @@ footer a:hover{color:var(--amber)}
 @media(max-width:640px){
  body{padding-bottom:72px}
  .hbar{height:64px}
- .brand img{height:36px}.brand{gap:9px}.hbar{gap:10px}
- .lockup .l1{font-size:9.5px}
- .lockup .l2{font-size:12.5px;letter-spacing:0}
- .btn-call{padding:9px 11px;font-size:12.5px;white-space:nowrap}
+ .brand img{height:32px}.brand{gap:7px;flex:1 1 auto;overflow:hidden}.hbar{gap:8px}nav{flex:0 0 auto}
+ .lockup{min-width:0}.lockup .l1{font-size:8px;letter-spacing:.14em}
+ .lockup .l2{font-size:10.5px;letter-spacing:0}
+ .btn-call{padding:8px 10px;font-size:11.5px;white-space:nowrap}
  h1{font-size:36px}
  h2{font-size:27px}
  section{padding:54px 0}
@@ -141,7 +141,7 @@ footer a:hover{color:var(--amber)}
  .trust{grid-template-columns:1fr 1fr;gap:8px 16px;font-size:12.5px}.trust span{white-space:normal}
  .eyebrow{letter-spacing:.16em}
  .tech img{aspect-ratio:16/10}
- .trust span{padding-right:12px;margin-right:12px}
+ .trust span{padding-right:0;margin-right:0}.fgrid{grid-template-columns:1fr 1fr;gap:32px 24px}.fgrid>div:first-child{grid-column:1/-1}footer p{max-width:none}
  .stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px}
  .stickybar a{flex:1}
 }
